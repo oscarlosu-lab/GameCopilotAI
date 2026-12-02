@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameCopilotAI — 100% Local &amp; Private AI Gaming Companion for Windows</title>
+  <meta name="description" content="100% local &amp; private AI gaming companion for Windows: real-time DirectX screen OCR, RAG strategy guides, Whisper voice input &amp; Ollama LLM HUD." />
+  <meta name="keywords" content="GameCopilotAI, local AI gaming assistant, Ollama gaming HUD, DirectX OCR, Whisper voice gaming, RAG strategy guides, private AI Windows, oscarlosu-lab" />
+  <meta name="author" content="oscarlosu-lab" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="canonical" href="https://oscarlosu-lab.github.io/GameCopilotAI/" />
+  <link rel="alternate" hreflang="en" href="https://oscarlosu-lab.github.io/GameCopilotAI/" />
+  <link rel="alternate" hreflang="es" href="https://oscarlosu-lab.github.io/GameCopilotAI/" />
+  <link rel="alternate" hreflang="x-default" href="https://oscarlosu-lab.github.io/GameCopilotAI/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GameCopilotAI" />
+  <meta property="og:url" content="https://oscarlosu-lab.github.io/GameCopilotAI/" />
+  <meta property="og:title" content="GameCopilotAI — 100% Local &amp; Private AI Gaming Companion" />
+  <meta property="og:description" content="Real-time DirectX screen OCR, RAG strategy guides, Whisper voice input and Ollama LLM HUD running 100% locally on Windows." />
+  <meta property="og:image" content="https://github.com/oscarlosu-lab.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GameCopilotAI — Local &amp; Private AI Gaming Companion" />
+  <meta name="twitter:description" content="Real-time DirectX screen OCR, RAG strategy guides, Whisper voice input &amp; Ollama LLM HUD." />
+  <meta name="twitter:image" content="https://github.com/oscarlosu-lab.png" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GameCopilotAI","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication, UtilitiesApplication","url":"https://oscarlosu-lab.github.io/GameCopilotAI/","codeRepository":"https://github.com/oscarlosu-lab/GameCopilotAI","license":"https://github.com/oscarlosu-lab/GameCopilotAI/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"oscarlosu-lab","url":"https://github.com/oscarlosu-lab"},"description":"100% local and private AI gaming companion for Windows with DirectX OCR, RAG guides, Whisper voice input and Ollama LLM HUD."}
+  </script>
+  <style>
+    :root{--bg:#070b14;--card:#101726;--line:#1e293b;--accent:#38bdf8;--violet:#818cf8;--text:#f1f5f9;--muted:#94a3b8}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#172554 0,var(--bg) 55%);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6}
+    header{position:relative;max-width:1040px;margin:0 auto;padding:64px 20px 32px;text-align:center}
+    .lang{position:absolute;top:16px;right:20px;display:inline-flex;border:1px solid var(--line);border-radius:99px;background:var(--card);overflow:hidden}
+    .lang button{border:0;background:transparent;color:var(--muted);padding:6px 14px;font-weight:700;cursor:pointer}
+    .lang button.active{background:linear-gradient(90deg,var(--accent),var(--violet));color:#070b14}
+    h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 12px}h1 span{color:var(--accent)}
+    .lead{color:var(--muted);max-width:740px;margin:0 auto 24px;font-size:1.1rem}
+    .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;text-decoration:none;color:#070b14;background:linear-gradient(90deg,var(--accent),var(--violet));margin:6px}
+    .btn.alt{background:var(--card);border:1px solid var(--line);color:var(--text)}
+    main{max-width:1040px;margin:0 auto;padding:12px 20px 48px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+    .card h3{margin:0 0 8px;color:var(--accent)}
+    footer{text-align:center;color:var(--muted);padding:32px 20px;border-top:1px solid var(--line)}
+    a{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+      <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+    </div>
+    <h1><span>GameCopilot</span>AI</h1>
+    <p class="lead" data-i18n="lead">100% local &amp; private AI gaming companion for Windows — real-time DirectX screen OCR, RAG strategy guides, Whisper voice input &amp; Ollama LLM HUD with zero cloud telemetry.</p>
+    <a class="btn" href="https://github.com/oscarlosu-lab/GameCopilotAI" data-i18n="btn_repo">View on GitHub</a>
+    <a class="btn alt" href="https://ko-fi.com/oscarlosu" data-i18n="btn_kofi">Support on Ko-fi</a>
+    <a class="btn alt" href="https://t.me/oscarlosu_lab" target="_blank" rel="noopener">Telegram</a>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card"><h3 data-i18n="f1_t">Real-Time DirectX OCR</h3><p data-i18n="f1_d">Reads on-screen quest text, stats and items locally without sending screenshots to external servers.</p></div>
+      <div class="card"><h3 data-i18n="f2_t">RAG Strategy Guides</h3><p data-i18n="f2_d">Queries local indexed walkthroughs and game knowledge bases with zero cloud latency.</p></div>
+      <div class="card"><h3 data-i18n="f3_t">Whisper Voice Input</h3><p data-i18n="f3_d">Ask questions hands-free while playing using local speech-to-text recognition.</p></div>
+      <div class="card"><h3 data-i18n="f4_t">Ollama Local LLM HUD</h3><p data-i18n="f4_d">Clean overlay powered by your local Ollama models on your own GPU.</p></div>
+    </div>
+  </main>
+  <footer>
+    <span data-i18n="foot">GameCopilotAI — 100% Local &amp; Private</span> ·
+    <a href="https://github.com/oscarlosu-lab/GameCopilotAI">GitHub</a> ·
+    <a href="https://t.me/oscarlosu_lab" target="_blank" rel="noopener">Telegram</a> ·
+    <a href="https://ko-fi.com/oscarlosu">Ko-fi</a>
+  </footer>
+  <script>
+    const I18N={
+      en:{lead:'100% local &amp; private AI gaming companion for Windows — real-time DirectX screen OCR, RAG strategy guides, Whisper voice input &amp; Ollama LLM HUD with zero cloud telemetry.',btn_repo:'View on GitHub',btn_kofi:'Support on Ko-fi',f1_t:'Real-Time DirectX OCR',f1_d:'Reads on-screen quest text, stats and items locally without sending screenshots to external servers.',f2_t:'RAG Strategy Guides',f2_d:'Queries local indexed walkthroughs and game knowledge bases with zero cloud latency.',f3_t:'Whisper Voice Input',f3_d:'Ask questions hands-free while playing using local speech-to-text recognition.',f4_t:'Ollama Local LLM HUD',f4_d:'Clean overlay powered by your local Ollama models on your own GPU.',foot:'GameCopilotAI — 100% Local &amp; Private'},
+      es:{lead:'Asistente gaming con IA 100 % local y privado para Windows — OCR en tiempo real sobre DirectX, guías RAG, voz con Whisper y HUD con Ollama sin telemetría ni nube.',btn_repo:'Ver en GitHub',btn_kofi:'Apoyar en Ko-fi',f1_t:'OCR DirectX en tiempo real',f1_d:'Lee textos, estadísticas y objetos de pantalla en local sin enviar capturas a servidores externos.',f2_t:'Guías de estrategia RAG',f2_d:'Consulta guías y bases de conocimiento indexadas en local sin latencia en la nube.',f3_t:'Entrada de voz Whisper',f3_d:'Pregunta manos libres mientras juegas con reconocimiento de voz local.',f4_t:'HUD con Ollama local',f4_d:'Overlay ligero impulsado por tus modelos Ollama locales en tu propia GPU.',foot:'GameCopilotAI — 100 % Local y Privado'}
+    };
+    function setLang(l){const d=I18N[l]||I18N.en;document.documentElement.lang=l;document.getElementById('btn-en').classList.toggle('active',l==='en');document.getElementById('btn-es').classList.toggle('active',l==='es');document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.getAttribute('data-i18n');if(d[k])e.innerHTML=d[k];});try{localStorage.setItem('gc_lang',l);}catch{}}
+    (function(){let s=null;try{s=localStorage.getItem('gc_lang');}catch{}const i=s||(navigator.language&&navigator.language.toLowerCase().startsWith('es')?'es':'en');if(i!=='en')setLang(i);})();
+  </script>
+</body>
+</html>
